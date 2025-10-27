@@ -1,0 +1,5 @@
+rumps
+requests
+keyring
+charset_normalizer
+pyobjc-framework-Cocoa
